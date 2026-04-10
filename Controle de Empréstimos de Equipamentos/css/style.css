@@ -1,0 +1,220 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    max-width: 900px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    animation: fadeIn 0.6s ease;
+    text-align: center;
+}
+
+/* TITULOS */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* FORM GRID (ORGANIZAÇÃO PROFISSIONAL) */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* CAMPOS GRANDES */
+.full-width {
+    grid-column: span 2;
+}
+
+/* INPUTS */
+input, select {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    min-width: 150px;
+    text-align: center;
+}
+
+/* BOTÕES */
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    min-width: 140px;
+}
+
+button:hover {
+    background: #0072ff;
+    transform: scale(1.05);
+}
+
+/* CONTAINER BOTÕES */
+.form-actions {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* BOTÃO VOLTAR */
+.btn-back {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    background: #00c6ff;
+    transform: translateX(-5px);
+}
+
+/* ===== TABELA PROFISSIONAL ===== */
+.table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* CABEÇALHO */
+.table thead th {
+    padding: 14px;
+    background: rgba(255,255,255,0.25);
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* CÉLULAS */
+.table td {
+    padding: 12px;
+    transition: 0.3s;
+}
+
+/* LINHAS ZEBRA */
+.table tbody tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+/* HOVER (SEM QUEBRAR ESTADO) */
+.table tbody tr {
+    transition: transform 0.3s ease;
+}
+
+.table tbody tr:hover {
+    transform: scale(1.01);
+}
+
+/* FUNDO SOMENTE NAS CÉLULAS NORMAIS */
+.table tbody tr:hover td:not(.estado) {
+    background: rgba(0, 198, 255, 0.2);
+}
+
+/* TEXTO COM BRILHO */
+.table tbody tr:hover td {
+    text-shadow: 0 0 5px rgba(0,198,255,0.6);
+}
+
+/* BORDAS */
+.table td, .table th {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ===== ESTADO DO EQUIPAMENTO ===== */
+.estado {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    position: relative;
+    z-index: 2;
+}
+
+.estado-novo {
+    background: rgba(0,255,136,0.3);
+}
+
+.estado-bom {
+    background: rgba(0,198,255,0.3);
+}
+
+.estado-regular {
+    background: rgba(255,165,0,0.3);
+}
+
+/* STATUS (EMPRÉSTIMOS) */
+.status-ok {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.status-alert {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

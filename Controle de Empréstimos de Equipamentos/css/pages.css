@@ -1,0 +1,60 @@
+/* ===== FORMULÁRIOS ORGANIZADOS ===== */
+.form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.form-grid input,
+.form-grid select {
+    flex: 1;
+    min-width: 180px;
+}
+
+/* ===== BOTÕES CENTRALIZADOS ===== */
+.form-actions {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+/* ===== BOTÃO PADRÃO ===== */
+.btn {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0072ff;
+    transform: scale(1.05);
+}
+
+/* ===== BUSCA ===== */
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    width: 250px;
+}
+
+/* ===== TABELA MAIS BONITA ===== */
+.table th {
+    background: rgba(255,255,255,0.25);
+    font-size: 15px;
+}
+
+.table td {
+    font-size: 14px;
+}
