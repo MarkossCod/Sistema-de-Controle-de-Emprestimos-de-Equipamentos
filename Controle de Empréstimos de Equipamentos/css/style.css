@@ -49,14 +49,13 @@ form {
     justify-content: center;
 }
 
-/* FORM GRID (ORGANIZAÇÃO PROFISSIONAL) */
+/* FORM GRID */
 .form-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 15px;
 }
 
-/* CAMPOS GRANDES */
 .full-width {
     grid-column: span 2;
 }
@@ -115,7 +114,7 @@ button:hover {
     transform: translateX(-5px);
 }
 
-/* ===== TABELA PROFISSIONAL ===== */
+/* ===== TABELA ===== */
 .table {
     width: 100%;
     margin-top: 20px;
@@ -125,26 +124,20 @@ button:hover {
     border-radius: 10px;
 }
 
-/* CABEÇALHO */
 .table thead th {
     padding: 14px;
     background: rgba(255,255,255,0.25);
-    font-size: 15px;
-    letter-spacing: 0.5px;
 }
 
-/* CÉLULAS */
 .table td {
     padding: 12px;
     transition: 0.3s;
 }
 
-/* LINHAS ZEBRA */
 .table tbody tr:nth-child(even) {
     background: rgba(255,255,255,0.05);
 }
 
-/* HOVER (SEM QUEBRAR ESTADO) */
 .table tbody tr {
     transition: transform 0.3s ease;
 }
@@ -153,28 +146,23 @@ button:hover {
     transform: scale(1.01);
 }
 
-/* FUNDO SOMENTE NAS CÉLULAS NORMAIS */
 .table tbody tr:hover td:not(.estado) {
     background: rgba(0, 198, 255, 0.2);
 }
 
-/* TEXTO COM BRILHO */
 .table tbody tr:hover td {
     text-shadow: 0 0 5px rgba(0,198,255,0.6);
 }
 
-/* BORDAS */
 .table td, .table th {
     border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
-/* ===== ESTADO DO EQUIPAMENTO ===== */
+/* ===== ESTADO ===== */
 .estado {
     padding: 5px 10px;
     border-radius: 8px;
     font-weight: bold;
-    position: relative;
-    z-index: 2;
 }
 
 .estado-novo {
@@ -189,7 +177,7 @@ button:hover {
     background: rgba(255,165,0,0.3);
 }
 
-/* STATUS (EMPRÉSTIMOS) */
+/* STATUS */
 .status-ok {
     color: #00ff88;
     font-weight: bold;
@@ -198,6 +186,37 @@ button:hover {
 .status-alert {
     color: #ff4d4d;
     font-weight: bold;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+}
+
+.menu button {
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* ÍCONES */
+.menu i {
+    font-size: 18px;
+}
+
+h1 i {
+    margin-right: 10px;
+    color: #00c6ff;
 }
 
 /* RESPONSIVO */
